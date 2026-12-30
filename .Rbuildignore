@@ -1,0 +1,6 @@
+^LICENSE\.md$
+^data-raw$
+^cran-comments\.md$
+^\.github$
+^.*\.Rproj$
+^\.Rproj\.user$

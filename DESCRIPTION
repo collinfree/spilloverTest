@@ -1,0 +1,22 @@
+Package: spilloverTest
+Type: Package
+Title: Testing for Spillovers in Network Experiments
+Version: 0.1.1
+Authors@R: person("Collin", "Free", role = c("aut", "cre", "cph"),
+    email = "collinfree@outlook.com")
+Description: Test whether changing other units' treatment assignments
+    can affect a unit that remains untreated. For a fixed undirected
+    network with independent Bernoulli assignment at a common known
+    probability, relate control outcomes to the fraction of treated
+    neighbors within prespecified strata. Estimate the score variance
+    accounting for adjacent units and units that share neighbors.
+    Compute an analytical test and, optionally, a rescaled Monte Carlo
+    permutation test. Includes diagnostics and two synthetic networks.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: stats
+LazyData: true
+NeedsCompilation: no
+URL: https://github.com/collinfree/spilloverTest
+BugReports: https://github.com/collinfree/spilloverTest/issues

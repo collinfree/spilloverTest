@@ -1,0 +1,5 @@
+export(spillover_test)
+S3method(print,spillover_test)
+S3method(summary,spillover_test)
+S3method(print,summary.spillover_test)
+importFrom(stats,ave,pnorm,var)
